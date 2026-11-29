@@ -1,0 +1,46 @@
+
+# CMake build directories
+build/
+build-*/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# Compiled firmware and binaries
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+*.o
+*.a
+*.obj
+
+# Local SDK installations
+.pico-sdk/
+pico-sdk/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and wireless credentials
+.env
+.env.*
+!.env.example
+secrets.h
+wifi_credentials.h
+credentials.json
+*.pem
+*.key
+
+# Local editor settings
+.vscode/settings.json
+*.code-workspace
