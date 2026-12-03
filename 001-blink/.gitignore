@@ -45,4 +45,4 @@ credentials.json
 *.key
 
 # Machine-specific editor settings
-.vscode/settings.json
+
