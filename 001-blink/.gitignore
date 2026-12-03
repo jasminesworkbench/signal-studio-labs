@@ -1,18 +1,25 @@
 
+# macOS
+.DS_Store
+
 # CMake build directories
 build/
 build-*/
 cmake-build-*/
-
-# CMake generated files
-CMakeCache.txt
+.cmake/
 CMakeFiles/
+generated/
+
+# CMake and Ninja artifacts
+CMakeCache.txt
 cmake_install.cmake
 compile_commands.json
+build.ninja
 .ninja_deps
 .ninja_log
+Makefile
 
-# Compiled firmware and binaries
+# Compiled firmware
 *.uf2
 *.elf
 *.bin
@@ -23,15 +30,11 @@ compile_commands.json
 *.a
 *.obj
 
-# Local SDK installations
+# Local SDK files
 .pico-sdk/
 pico-sdk/
 
-# Operating system files
-.DS_Store
-Thumbs.db
-
-# Secrets and wireless credentials
+# Credentials and secrets
 .env
 .env.*
 !.env.example
@@ -41,6 +44,5 @@ credentials.json
 *.pem
 *.key
 
-# Local editor settings
+# Machine-specific editor settings
 .vscode/settings.json
-*.code-workspace
