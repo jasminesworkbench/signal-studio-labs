@@ -12,8 +12,12 @@
 #include "pico/cyw43_arch.h"
 #endif
 
-#ifndef LED_DELAY_MS
-#define LED_DELAY_MS 250
+#ifndef LED_ON_MS
+#define LED_ON_MS 250
+#endif
+
+#ifndef LED_OFF_MS
+#define LED_OFF_MS 750
 #endif
 
 // Perform initialisation
@@ -44,10 +48,11 @@ void pico_set_led(bool led_on) {
 int main() {
     int rc = pico_led_init();
     hard_assert(rc == PICO_OK);
+
     while (true) {
         pico_set_led(true);
-        sleep_ms(LED_DELAY_MS);
+        sleep_ms(LED_ON_MS);
         pico_set_led(false);
-        sleep_ms(LED_DELAY_MS);
+        sleep_ms(LED_OFF_MS);
     }
 }
